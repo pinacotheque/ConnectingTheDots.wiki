@@ -3,6 +3,8 @@
 2. Who is the target users?
 3. Will the topics be private or public?
 4. Who can initiate the discussions? and how it will be initiated?
+5. What exactly we are connecting?
+
 
 ## Functionality
 1. How can users interact with the discussions?
