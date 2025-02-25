@@ -16,7 +16,7 @@
 3. Who will moderate the discussions?
 4. What are the user roles?
 
-## Content and Data Management
+## Content and Data Management
 1. Will topics be categorized?
 2. will there be subspaces?
 
