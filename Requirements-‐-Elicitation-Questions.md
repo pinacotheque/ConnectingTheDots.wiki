@@ -4,6 +4,7 @@
 3. Will the topics be private or public?
 4. Who can initiate the discussions? and how it will be initiated?
 5. What exactly we are connecting?
+6. Do we have one specific topic or we can have multiple topics to join?
 
 
 ## Functionality
