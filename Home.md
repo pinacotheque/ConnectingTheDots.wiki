@@ -4,4 +4,4 @@ Welcome to the pinakothek wiki!
 
 [QueryExamples](QueryExamples)
 
-[Requirements](Requirements)
+[RequirementsGathering](RequirementsGathering)
