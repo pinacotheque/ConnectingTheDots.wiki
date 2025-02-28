@@ -1,6 +1,6 @@
 Welcome to the ConnectingTheDots wiki!
 # Research
-## Wikidata
+
 
 [QueryExamples](QueryExamples)
 
