@@ -1,6 +1,6 @@
 Welcome to the ConnectingTheDots wiki!
-# Research
 
+# Research
 
 [QueryExamples](QueryExamples)
 
@@ -9,3 +9,4 @@ Welcome to the ConnectingTheDots wiki!
 [MockupStoryboard](MockupStoryboard)
 
 [RequirementsSpecification](RequirementsSpecification)
+
