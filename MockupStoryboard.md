@@ -12,7 +12,7 @@ The mockups are based on the requirements briefing from the customer.
 
 - **The Profile Page** displays user information, expertise and skillset of the user and contribution history to the topics. Users can update their details and track their contributions.
 
-<img width="1000" alt="Screen Shot 2025-03-02 at 00 30 11" src="https://github.com/user-attachments/assets/10c661dc-54de-4838-a62d-b1ff0240205c" />
+<img width="955" alt="Screen Shot 2025-03-02 at 00 39 20" src="https://github.com/user-attachments/assets/4a9506ee-c51e-4869-a5e6-9bff86a0ff6f" />
 
 
 
