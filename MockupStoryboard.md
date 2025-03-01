@@ -1,4 +1,4 @@
-The mockups and storyboard of the project based on the requirements briefing from the customer.
+The mockups are based on the requirements briefing from the customer.
 
 - **Registration Page** and login page provide a simple and secure way for users to access the platform. Users can create accounts and sign in with their credentials.
 
