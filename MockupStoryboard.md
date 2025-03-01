@@ -6,17 +6,18 @@ The mockups and storyboard of the project based on the requirements briefing fro
 
 - **The Home Page** provides an overview of the environment, allowing users to explore spaces with search bar and tag filters, and navigate easily. It serves as the entry point for engagement and collaboration.
 
-<img width="976" alt="Screen Shot 2025-03-02 at 00 14 17" src="https://github.com/user-attachments/assets/9fc02425-e1d5-4bc5-91f4-d953a7c0a904" />
+<img width="1067" alt="Screen Shot 2025-03-02 at 00 29 28" src="https://github.com/user-attachments/assets/87f9d100-fc7a-41a6-9afe-b757d814d10d" />
+
 
 
 - **The Profile Page** displays user information, expertise and skillset of the user and contribution history to the topics. Users can update their details and track their contributions.
 
-<img width="895" alt="Screen Shot 2025-03-01 at 20 07 16" src="https://github.com/user-attachments/assets/c4a5ee2f-971a-4dbb-99f7-e86277e88136" />
+<img width="1000" alt="Screen Shot 2025-03-02 at 00 30 11" src="https://github.com/user-attachments/assets/10c661dc-54de-4838-a62d-b1ff0240205c" />
+
+
 
 - **The Subject Page** is where discussions happen. Users can contribute and share insights on specific topics. They can add their contributions to the graph and to the discussion chat.
 
-
-<img width="993" alt="Screen Shot 2025-03-02 at 00 19 51" src="https://github.com/user-attachments/assets/0f4be754-3fa2-4e93-8956-b610f673be62" />
-
+<img width="1031" alt="Screen Shot 2025-03-02 at 00 34 04" src="https://github.com/user-attachments/assets/0120cb31-0211-4247-ba63-f00f8a452551" />
 
 
