@@ -36,5 +36,13 @@ The platform allows multiple users to engage in the same subject with contributi
 
 
 
+## 4. System Architecture
+
+
+## 5. Constraints
+
+## 6. Assumptions and Dependencies
+
+
 
 
