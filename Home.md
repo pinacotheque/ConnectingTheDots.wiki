@@ -1,10 +1,12 @@
 Welcome to the ConnectingTheDots wiki!
 
-# Research
+## 🔎 Research
 
 [QueryExamples](QueryExamples)
 
 [RequirementsGathering](RequirementsGathering)
+
+## 📄 Design and Documentation
 
 [MockupStoryboard](MockupStoryboard)
 
