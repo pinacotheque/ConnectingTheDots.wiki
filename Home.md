@@ -12,3 +12,5 @@ Welcome to the ConnectingTheDots wiki!
 
 [RequirementsSpecification](RequirementsSpecification)
 
+[UMLDiagrams](UMLDiagrams)
+
