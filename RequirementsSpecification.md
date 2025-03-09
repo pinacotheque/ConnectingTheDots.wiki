@@ -20,13 +20,13 @@ The platform allows multiple users to engage in the same subject with contributi
 
 * 2.2.1 Users shall be able to create, join and leave spaces based on the topics of their interest.
 
-* 2.2.2 Spaces shall allow users to join discussion in the forum with text posts and images.
+* 2.2.2 The system shall allow users to join discussion in the forum with text posts and images.
 
 * 2.2.4 The system shall allow each space to be assigned one or more predefined tags for categorization and show the tag information in the space.
 
 * 2.2.5 The predefined tags shall be curated by the admins to maintain consistency and avoid duplicates.
 
-* 2.2.6 Each space shall maintain a list of contributors who actively participate in discussions and content creation.
+* 2.2.6 The system shall maintain a list of contributors who actively participate in discussions and content creation.
 
 * 2.2.7 Users shall be able to see the list of contributors to the space.
 
