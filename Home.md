@@ -2,7 +2,7 @@ Welcome to the ConnectingTheDots wiki!
 
 ## 🔎 Research
 
-[QueryExamples](Query Examples)
+[QueryExamples](QueryExamples)
 
 [Requirements Gathering](RequirementsGathering)
 
