@@ -2,9 +2,9 @@ Welcome to the ConnectingTheDots wiki!
 
 ## 🔎 Research
 
-[QueryExamples](QueryExamples)
+[QueryExamples](Query Examples)
 
-[RequirementsGathering](RequirementsGathering)
+[Requirements Gathering](RequirementsGathering)
 
 ## 📄 Design and Documentation
 
